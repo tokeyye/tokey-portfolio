@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tokey Official Team</title>
+    <style>
+        /* 全局重置与字体 */
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background-color: #f9f9f9;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+        }
+
+        /* 容器样式 */
+        .container {
+            background: white;
+            width: 100%;
+            max-width: 600px; /* 调整为更宽以适应团队展示 */
+            padding: 40px;
+            border-radius: 16px;
+            box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+            text-align: center;
+            margin: 20px;
+        }
+
+        /* 头部和简介 */
+        h1 {
+            font-size: 32px;
+            margin-bottom: 5px;
+            color: #222;
+        }
+        p.tagline {
+            color: #666;
+            margin-bottom: 30px;
+            font-size: 18px;
+            font-weight: 300;
+        }
+
+        /* 团队成员/项目展示区 */
+        .section-title {
+            font-size: 22px;
+            color: #1a73e8;
+            margin-top: 30px;
+            margin-bottom: 20px;
+            border-bottom: 2px solid #eee;
+            padding-bottom: 10px;
+        }
+        .portfolio-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            text-align: left;
+        }
+        .project-card {
+            border: 1px solid #e0e0e0;
+            border-radius: 8px;
+            overflow: hidden;
+            transition: box-shadow 0.3s ease;
+        }
+        .project-card:hover {
+            box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+        }
+        .project-card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+        }
+        .project-info {
+            padding: 15px;
+        }
+        .project-info h3 {
+            font-size: 18px;
+            margin-bottom: 5px;
+            color: #333;
+        }
+        .project-info p {
+            font-size: 14px;
+            color: #777;
+        }
+
+        /* 页脚 */
+        footer {
+            margin-top: 40px;
+            font-size: 12px;
+            color: #999;
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        
+        <h1>Tokey Official Team</h1>
+        <p class="tagline">创意与技术融合之地。我们的目标是打造完美的数字产品。</p>
+
+        <div class="section-title">📽️ 精选作品 (Bilibili Embedded)</div>
+        <div id="video-area">
+            <p style="padding: 20px; border: 1px dashed #ccc;">[这里将放置你的 Bilibili 嵌入代码]</p>
+        </div>
+
+
+        <div class="section-title">🖼️ 我们的项目 (图片将使用 OSS 链接)</div>
+        <div class="portfolio-grid">
+            
+            <div class="project-card">
+                <img src="https://via.placeholder.com/250x180?text=Project+One" alt="项目一封面">
+                <div class="project-info">
+                    <h3>项目一：电商界面设计</h3>
+                    <p>利用 Figma 协作完成的现代电商平台 UI/UX 方案。</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://via.placeholder.com/250x180?text=Team+Project+Two" alt="项目二封面">
+                <div class="project-info">
+                    <h3>项目二：开源工具库</h3>
+                    <p>为开发者社区贡献的 React 组件库，已获得 500+ Star。</p>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <img src="https://via.placeholder.com/250x180?text=Individual+Portfolio" alt="项目三封面">
+                <div class="project-info">
+                    <h3>个人作品：摄影集锦</h3>
+                    <p>由主要设计师 Tokey 独立完成的个人摄影作品集。</p>
+                </div>
+            </div>
+
+        </div>
+
+        <footer>
+            <p>联系邮箱: team@tokeyofficial.org</p>
+            &copy; 2025 Tokey Official Organization. All Rights Reserved.
+        </footer>
+    </div>
+
+</body>
+</html>
